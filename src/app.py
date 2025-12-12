@@ -17,4 +17,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-print("CLI is running on the new branch.")
